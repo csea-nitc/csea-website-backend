@@ -22,8 +22,7 @@
       "regex": "^B[0-9]{2}$"
     },
     "position": {
-      "type": "string",
-      "required": true
+      "type": "string"
     },
     "order": {
       "type": "integer",
