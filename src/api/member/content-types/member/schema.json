@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "members",
+  "info": {
+    "singularName": "member",
+    "pluralName": "members",
+    "displayName": "Member",
+    "description": "CSEA members, shown by batch on the People page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "batch": {
+      "type": "string",
+      "required": true,
+      "regex": "^B[0-9]{2}$"
+    },
+    "position": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer",
+      "default": 100
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}
